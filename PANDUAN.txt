@@ -1,0 +1,9 @@
+WARUNG OTP - versi lengkap (Cloudflare Worker + KV + AscnOTP)
+
+Yang sudah jalan: daftar, login, saldo, order nomor, pesanan aktif + OTP,
+batalkan/refund, riwayat, deposit QRIS (saldo otomatis bertambah).
+
+Pasang: upload file di folder ini ke repo GitHub (Add file > Upload files).
+File yang wajib: worker.js, app.js, index.html, style.css, wrangler.toml, .assetsignore
+Variables di Cloudflare: lihat .env.example (JWT_SECRET dan ASCNOTP_API_KEY wajib).
+Jangan pernah menaruh API key di file mana pun.
